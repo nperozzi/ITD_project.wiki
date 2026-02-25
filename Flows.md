@@ -1,5 +1,4 @@
-# Flows:
-### Price update flow
+# Price update flow
 1) System Admin updates a price in the frontend.
 2) Backend validates the price according to rules.
 3) Backend sends price update to the gateway
@@ -8,7 +7,7 @@
 8) Gateway forwards confirmation to the backend.
 9) Backend stores confirmation.
 
-### Provisioning flow
+# Provisioning flow
 1) The employee gets tasked with installing several tags on shelves. Take with him/her a barcode scanner connected to a laptop and a bag of tags.
 2) Logs into the frontend and accesses the "provisioning" section.
 3) Goes to a location, fills the shelf with product 1.
@@ -19,7 +18,7 @@
 8) Presses "Complete". Tag, product, and shelf are bound. The tag displays information.
 9) Repeat steps 2 to 8.
 
-### Exception flow
+# Exception flow
 1) Gateway sends update to the tag.
 2) Tag does not send an acknowledgement.
 3) Gateway retries 10 times and tag does not respond.
