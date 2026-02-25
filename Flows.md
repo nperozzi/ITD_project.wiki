@@ -1,4 +1,4 @@
-# Price update flow
+# Immediate price update flow
 1) System Admin updates a price in the frontend.
 2) Backend validates the price according to rules.
 3) Backend sends price update to the gateway
@@ -6,6 +6,11 @@
 5) Tag gets updated and sends an acknowledgement to the gateway.
 8) Gateway forwards confirmation to the backend.
 9) Backend stores confirmation.
+
+# Scheduled price update flow
+1) System Admin enters several price changes and schedules them for a release date.
+2) Backend creates the assignments and schedules the job.
+3) Same propagation and confirmation flow from "Immediate price update flow" (steps 3 to 9)
 
 # Provisioning flow
 1) The employee gets tasked with installing several tags on shelves. Take with him/her a barcode scanner connected to a laptop and a bag of tags.
@@ -19,9 +24,9 @@
 9) Repeat steps 2 to 8.
 
 # Exception flow
-1) Gateway sends update to the tag.
+1) Gateway sends an update to the tag.
 2) Tag does not send an acknowledgement.
-3) Gateway retries 10 times and tag does not respond.
+3) Gateway retries 10 times, and the tag does not respond.
 4) Gateway sends an error message to the backend.
 5) Backend stores tag status as "FAIL".
 
