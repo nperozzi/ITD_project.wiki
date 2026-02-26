@@ -1,10 +1,11 @@
 # Immediate price update flow
 1) System Admin updates a price in the frontend.
 2) Backend validates the price according to rules.
-3) Backend sends price update to the gateway
+3) Backend sends price update to the gateway (Backend publishes `esl/command/price_update`)
+4) Gateway validates payload.
 4) According to gateway latency(schedule), gateway sends update to tag.
 5) Tag gets updated and sends an acknowledgement to the gateway.
-8) Gateway forwards confirmation to the backend.
+8) Gateway forwards confirmation to the backend. Publish in `esl/event/price_ack`.
 9) Backend stores confirmation.
 
 # Scheduled price update flow
@@ -26,8 +27,8 @@
 # Exception flow
 1) Gateway sends an update to the tag.
 2) Tag does not send an acknowledgement.
-3) Gateway retries 10 times, and the tag does not respond.
-4) Gateway sends an error message to the backend.
+3) Gateway retries 5 times, and the tag does not respond.
+4) Gateway sends an error message to the backend in `esl/event/price_fail`
 5) Backend stores tag status as "FAIL".
 
 > OTHER IDEA:
