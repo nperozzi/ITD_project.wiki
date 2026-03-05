@@ -4,8 +4,8 @@
 * ShelfLocation(id, store_id, aisle, level)
 * Product(id, sku, name, attributes_json, price)
 * Tag(id, battery_pct, status, product_id, shelf_location_id)
-* TagPayload (id, payload_json)
-* Promotion(id, product_id, promo_type, value, start_at, end_at, priority)
+* TagPayload (id, payload_json, tag_id)
+* Promotion(id, product_id, promo_type, value, start_at, end_at)
 
 > OTHER IDEA: 
 > UpdateJob(id, trigger_type, initiated_by, created_at, status)
