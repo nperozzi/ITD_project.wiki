@@ -10,10 +10,10 @@
 > > * Forwards payload to tag.
 > 1) **[Tag]** Tag receives payload
 > > * Validates payload
-> > * Sends ACK
+> > * Sends acknowledgement
 > > * Displays data.
-> 1) **[Gateway]** Gateway forwards ACK to Backend.
-> 1) **[Backend]** Backend stores ACK.
+> 1) **[Gateway]** Gateway forwards acknowledgement to Backend.
+> 1) **[Backend]** Backend stores acknowledgement.
 
 # Assignment (Assigning a product to tags)
 > 1) **[Employee]** The employee gets tasked with installing several tags on shelves. Take with him/her a barcode scanner connected to a laptop and a bag of tags. Logs into the frontend and accesses the "provisioning" section. Goes to a location, fills the shelf with product 1. Takes a tag and turns it on. Scans the QR/bar code on the tag, and the frontend fills up the tag_id field. Scans the bar code on one unit of product 1, and the frontend fills up the product_id field. Scans the shelf QR/bar code, and the frontend fills up the shelf_id. Presses "Complete".
@@ -28,10 +28,10 @@
 > > * Forwards payload to tag.
 > 1) **[Tag]** Tag receives payload
 > > * Validates payload
-> > * Sends ACK
+> > * Sends acknowledgement
 > > * Displays data.
-> 1) **[Gateway]** Gateway forwards ACK to Backend.
-> 1) **[Backend]** Backend stores ACK.
+> 1) **[Gateway]** Gateway forwards acknowledgementto Backend.
+> 1) **[Backend]** Backend stores acknowledgement.
 
 # Tag Advertising
 > 1) **[Tag]** Every approx. 1 min, the tag publishes a package
@@ -58,10 +58,10 @@
 > 1) **[Gateway]** Gateway forwards payload to the tag
 > 1) **[Tag]** Tag receives payload
 > > * Validates payload
-> > * Sends ACK
+> > * Sends acknowledgement
 > > * Displays data.
-> 1) **[Gateway]** Gateway forwards ACK to Backend.
-> 1) **[Backend]** Backend stores ACK.
+> 1) **[Gateway]** Gateway forwards acknowledgementto Backend.
+> 1) **[Backend]** Backend stores acknowledgement.
 
 # Exception flow
 > 1) **[Gateway]** Gateway sends an update to the tag.
