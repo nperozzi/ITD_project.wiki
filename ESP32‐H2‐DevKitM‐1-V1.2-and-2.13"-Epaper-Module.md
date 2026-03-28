@@ -11,9 +11,12 @@
 Always use the UART USB-C connector on the board.
 
 # Arduion IDE setup
-* Tools -> Board = ESP32H2 Dev Module
-Library needed:
-* Tools -> Manage Libraries... = Search and download "GxEPD2"
+* To add the ESP32 boards:
+File -> Preferences -> Additional Board Manager URLs = Add `https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json`
+* To select the board for upload:
+Tools -> Board = ESP32H2 Dev Module
+* Library needed:
+Tools -> Manage Libraries... = Search and download "GxEPD2"
 
 # Other settings:
 * EpaperModule type: GxEPD2_213_B74
