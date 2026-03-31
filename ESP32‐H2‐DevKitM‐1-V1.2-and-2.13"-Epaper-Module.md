@@ -12,7 +12,8 @@ Always use the UART USB-C connector on the board.
 
 # Arduion IDE setup
 * To add the ESP32 boards:
-File -> Preferences -> Additional Board Manager URLs = Add `https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json`
+1) File -> Preferences -> Additional Board Manager URLs = Add `https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json`
+2) Go to board manager -> search esp32 (by Espressif Systems)
 * To select the board for upload:
 Tools -> Board = ESP32H2 Dev Module
 * Library needed:
