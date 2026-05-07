@@ -15,7 +15,7 @@
 1) __Build gateway container:__ In the Pi, go to the repo´s root folder and run `bash ./apps/gateway/build_gateway.sh`
 2) __Get your computer IP in the network__. See instructions below.
 3) In the Pi, go to the repo root folder and do `export MQTT_BROKER=<your-computers-ip-address>`
-4) Run `bash .apps/gateway/run_gateway.sh`
+4) Run `bash ./apps/gateway/run_gateway.sh`
 4) If the gateway is connected to the tag and the backend, you should see:
 ```
 - Gateway connected to tag: True
